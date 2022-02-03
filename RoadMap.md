@@ -4,7 +4,6 @@
 ## v1
 - UI setup for Home, Marketplace and Profile screens
 - Setup Firebase
-- 
 
 ## v2
 - Setup State Management method (i.e. BLoC or Cubit).
