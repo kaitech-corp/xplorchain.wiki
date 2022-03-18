@@ -14,13 +14,13 @@
 - Display test NFT's owned by Kai Technologies Corp.
 
 ## v3.1
-- Test out using Cardano
+- Test version using XRPL
 
 ## v3.2
-- Test out using Cardano
+- Test version using Cardano
 
 ## v3.3
-- Test out using Ethereum
+- Test version using Solana
 
 ## v4 
-- Setup and test connection to mobile wallet (i.e. Coinbase, MetaMask, etc)
+- Setup and test connection to mobile wallets (i.e. Coinbase, MetaMask, XUMM etc)
