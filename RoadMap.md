@@ -1,4 +1,4 @@
-#RoadMap for Travel-Chain
+#RoadMap for Xplorchain
 (Subject to change)
 
 ## v1
