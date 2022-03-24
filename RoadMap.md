@@ -7,10 +7,10 @@
 
 ## v2
 - Setup State Management method (i.e. BLoC or Cubit).
-- Save and retrieve profile data.
+- Initiate Cloud Functions 
 
 ## v2
-- Initiate Cloud Functions to retrieve data using thirdWeb SDK.
+- Setup and test connection to mobile wallets (i.e. Coinbase, MetaMask, XUMM etc)
 - Display test NFT's owned by Kai Technologies Corp.
 
 ## v3.1
@@ -22,5 +22,5 @@
 ## v3.3
 - Test version using Solana
 
-## v4 
-- Setup and test connection to mobile wallets (i.e. Coinbase, MetaMask, XUMM etc)
+
+
